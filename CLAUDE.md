@@ -152,6 +152,15 @@ and the HTML `alt` in the same pass, as with any other copy.
 
 ## Content status
 
+**The app comes first (since v110, December 2026).** The owner sends people to the site
+mainly to see the app (Demo, Download), not to consider the evaluation service. The nav runs
+Home · Demo · About · Evaluation Process · Download, with Download drawn as an orange button
+(`.nav__link--cta`). The home hero's buttons go to Demo and Download, and the 404 card
+goes to Demo. The mission, the research on About and the evaluation program stay as they
+are: the program is still part of the vision, now reached lower on Home and from its own
+page. New pointers the site adds should lead to the app first. v109, from before
+the change, is in the archive folder below and in git as the tag `v109-before-app-first`.
+
 The copy is realistic placeholder text for a fictional organisation. Not yet real:
 staff and board names, all statistics, and most images (inline SVG placeholders stand in;
 the four phase cards on Programs & Services use real tool screenshots from `assets/`).

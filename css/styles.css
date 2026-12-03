@@ -561,6 +561,28 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-7) 0; }
   .header-actions .btn { display: none; }
 }
 
+/* The app is the site's product (v110 of the copy doc), so Download is the one nav item
+   drawn as a button: orange, like every "Download the app" button on the site. It comes
+   after the mobile rules above so its pill shape holds in the drop-down panel too. On the
+   Download page itself a ring around it stands in for the usual tinted current-page mark. */
+.nav__link--cta {
+  margin-left: var(--sp-2);
+  padding-inline: var(--sp-4);
+  background: var(--accent);
+  color: #1b0f03;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sm);
+}
+.nav__link--cta:hover { background: var(--amber-400); color: #1b0f03; }
+.nav__link--cta[aria-current="page"] {
+  background: var(--accent);
+  color: #1b0f03;
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+}
+@media (max-width: 900px) {
+  .nav__link--cta { margin: var(--sp-3) 0 0; text-align: center; }
+}
+
 /* --------------------------------------------------------------------------
    6. Hero
    -------------------------------------------------------------------------- */
