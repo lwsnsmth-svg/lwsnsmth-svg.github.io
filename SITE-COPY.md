@@ -3,7 +3,34 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 110 · **Updated:** 2 December 2026 · **Covers:** 8 pages
+**Version:** 111 · **Updated:** 2 December 2026 · **Covers:** 8 pages
+
+> **What changed in v111.** At your request, the seven screenshots in the cards are new, taken
+> from the demo as it is today (the same job-readiness sample program). Each one matches its card:
+>
+> - **Logic Models & Metric Integration** / Evaluative Foundation: the logic model's Whole program
+>   layer, inputs to long-term outcomes, with the value on every node.
+> - **Data Architecture**: the Data view's Lineage tab, with one data series traced to the number
+>   it feeds in the model.
+> - **Analytics & Forward Planning** / Analytics & Inference: one activity under the "Second
+>   funder joins" scenario: its trend over time, what moves it, its sensitivity to inputs and
+>   what it rests on.
+> - **Monitoring, Learning & Reporting** (Evaluation Process only): the scenario list beside
+>   every indicator in the model under that scenario.
+> - **Stakeholder Mapping**: the whole stakeholder map with its legend.
+> - **Policy and Practice Context**: rules in force beside proposed changes, with one change
+>   switched into the projection and its effect on grant funding shown above.
+> - **Evidence & Theories of Change**: the Theory of Change map with every link colored by its
+>   evidence, and the sources and assumptions behind the refuted link underneath.
+>
+> All seven are now 16:9, the cards' own shape, so no card crops its picture any more. The old
+> ones came from earlier builds of the app. Each swap is in the Images tab's history, with the
+> old file, so any of them can be undone on its own.
+>
+> Alt text: two descriptions in `ALT.home_tools` changed to match the new pictures. Card 2 no
+> longer says "for three topics" (two show), and Card 3 now starts "Theory of change map" (was
+> "Logic model"), ending "above the sources and assumptions behind one link" (was "above a library
+> of sources and a list of assumptions"). The other five held as they were. **No ID changed.**
 
 > **What changed in v110.** At your request, the site now presents the app as its main product,
 > with as little rewording as possible. Before anything changed, v109 was logged three ways: a
@@ -1895,7 +1922,8 @@ sections they linked down to are gone (the app in §D3 covers the phases). These
 screenshot of a working tool in place of its placeholder illustration: Phase 1 a logic
 model, Phase 2 a data-lineage view, Phase 3 a single-indicator analysis, Phase 4 a
 scenario dashboard (`assets/phase-1-logic-model.png` … `phase-4-scenarios.png`). The cards
-crop to 16:9; Phases 2–4 are anchored to the top of the screenshot so their headers stay
+crop to 16:9; since v111 the screenshots are 16:9 themselves, so each card shows all of its
+screenshot. Phases 2–4 stay anchored to the top, so a taller replacement would keep its header
 in view. Alt text is in `ALT.programs`.
 
 **ID: `PROGRAMS.CARDS.h2`**
@@ -2223,8 +2251,9 @@ stock photo of people at a whiteboard.
 
 **ID: `ALT.programs`**
 Context: Cards 1–4 describe real screenshots since v13, so they say what the image shows
-rather than naming an illustration. The sample data in the screenshots (a mentoring and
-employment program) is not described — it is example data, not a client result. The four
+rather than naming an illustration. The sample data in the screenshots (a job-readiness
+program) is not described — it is example data, not a client result. The screenshots were
+retaken from the current demo in v111; they show the same views, so the wording held. The four
 "detail" illustrations went with the phase detail sections in v74.
 > Card 1: Logic model linking a program's inputs and activities through its outputs to short-, medium- and long-term outcomes
 > Card 2: Data lineage view tracing each number in the model back to the data series it comes from
@@ -2239,10 +2268,12 @@ screenshots as `ALT.programs` cards 1–3, so the wording matches it.
 > Thumbnail 3: Analysis of one program activity: its trend over time, what moves it, its sensitivity to inputs and the assumptions it rests on
 
 **ID: `ALT.home_tools`**
-Context: New in v46. The three tool-view cards under the phase cards on the home page.
+Context: New in v46. The three tool-view cards under the phase cards on the home page. The
+screenshots were retaken from the current demo in v111: Card 3 now shows the Theory of Change
+view rather than the logic model, and Card 2 shows two of the three policy topics.
 > Card 1: Stakeholder map showing ten stakeholders as shapes, grouped by type, with labelled links such as funds, governs and delivers to
-> Card 2: Policy and practice timeline for three topics, showing the rule in force today beside proposed changes that can be included in a projection
-> Card 3: Logic model from inputs to long-term outcomes with each link colored by strength of evidence, above a library of sources and a list of assumptions
+> Card 2: Policy and practice timeline showing the rules in force today beside proposed changes that can be included in a projection
+> Card 3: Theory of change map from inputs to long-term outcomes with each link colored by strength of evidence, above the sources and assumptions behind one link
 
 **ID: `ALT.demo`**
 Context: New in v16. Not an image: the name a screen reader announces for the embedded
