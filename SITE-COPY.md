@@ -3,7 +3,45 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 109 · **Updated:** 12 November 2026 · **Covers:** 8 pages
+**Version:** 110 · **Updated:** 2 December 2026 · **Covers:** 8 pages
+
+> **What changed in v110.** At your request, the site now presents the app as its main product,
+> with as little rewording as possible. Before anything changed, v109 was logged three ways: a
+> full copy of the site in `~/Desktop/Ascent Website archive/2026-12-02 before app-first
+> reorientation/`, the git tag `v109-before-app-first`, and v109 in this editor's History.
+>
+> Moved, with no new wording:
+>
+> - **Navigation** (`GLOBAL.NAV.items`), on every page, now runs Home, Demo, About, Evaluation
+>   Process, Download. Demo is now second and Evaluation Process is last of the plain links.
+>   Download is drawn as an orange button, like the site's other "Download the app" buttons, and
+>   on the Download page an orange ring marks it as the current page.
+> - **Home hero** (`HOME.HERO.buttons`): "Our program" is replaced by "Try the demo" and "Download
+>   the app", the same two buttons as under the tool cards. Home still reaches the program from
+>   the "Why it matters" button and the "Our program" button in "Ascent Evaluation, in brief".
+>
+> Reworded, all of it mine, so change it freely:
+>
+> - **Hero badge** (`HOME.HERO.badge`): your sentence with its two halves swapped, so it leads
+>   with the software: "Intuitive software and unrestricted implementation support make MEL
+>   accessible to **every** program".
+> - **Home page description** (`SEO.home`): the second sentence now describes the app, borrowing
+>   the Demo page's own description (`SEO.demo`). It was "Ascent helps nonprofits learn what their
+>   programs cause, for whom, and why—at a price they can meet." This is also the summary a
+>   message or social post shows under a link to the home page.
+> - **404 shortcut card** (`NOTFOUND.cards`) now goes to Demo, "Try the app in your browser."
+>   (was Evaluation Process).
+>
+> Unchanged on purpose: the mission (the hero headline and lead, the footer and the tagline under
+> the name), About's impact logic and evidence timeline, and the Evaluation Process page.
+> Returning visitors' browsers are told to fetch the stylesheet afresh. **No ID changed.**
+>
+> Worth a look: the hero lead is still the mission sentence about "an integrated evaluation
+> model", so only the buttons and the badge mention the app above the fold. A short second
+> sentence there would say what the app is, if you want one. The section under the hero
+> still opens "An evaluation process accountable to outcomes and a platform to monitor it all",
+> process first, though all six cards in it show the app. And Demo and Download, now where most
+> visitors are sent, still have no visible text saying what the app is (see v107).
 
 > **What changed in v109.** Your edit to the third tool card on Home ("Evidence & Theories of
 > Change", `HOME.METHODS.tools`, Description 3) is applied, word for word. It now opens "Trace
@@ -1326,13 +1364,15 @@ shrinking again.
 Context: Horizontal on desktop, a drop-down panel on mobile. Order is left to right.
 The page file is still named `programs.html` internally — only the visible label changed,
 so no links break. "Demo" (v16) goes to `demo.html` and
-"Download" (v63) to `download.html`.
+"Download" (v63) to `download.html`. Since v110 the app comes first: Demo follows Home,
+Evaluation Process is the last plain link, and Download sits at the end as an orange button
+(at the bottom of the panel on mobile).
 Fits: 1–2 words each. Six items is about the ceiling before it crowds the logo, and
 the nav now has five. Our Model is deliberately not in it (v79): that page is unlisted.
 > Home
+> Demo
 > About
 > Evaluation Process
-> Demo
 > Download
 
 ## A3. Footer — organisation blurb
@@ -1362,9 +1402,11 @@ that, in plain terms. **Simplified on 1 October (v8):** the six method cards bec
 short paragraphs of plain prose (§B2), which also say how Ascent combines evaluation
 capacity building with implementation science, and the hypothetical job-training example
 that followed them was removed. Ascent itself comes second, in a single "in brief" section
-near the bottom.
+near the bottom. **Reoriented on 2 December (v110)** around the app, which is what most
+visitors now come to see: the hero's buttons go to Demo and Download, so the evaluation
+program is reached lower down, from "Why it matters" (§B3) and "in brief" (§B5).
 
-The hero is yours; its first button now says "Our program". The "What evaluation is" section that followed it — the
+The hero is yours; since v110 its buttons are "Try the demo" and "Download the app". The "What evaluation is" section that followed it — the
 "Measurement tells you what happened. Evaluation tells you what your program caused."
 heading and its two-column comparison table (`HOME.MORE.*`) — was removed at your request,
 so the page now goes straight from the hero to "How evaluation goes further". The "What we will not
@@ -1396,10 +1438,14 @@ Fits: 3–4 lines, ~180 characters; the v71 wording runs longer.
 > The Ascent Collaborative's mission is to champion and implement an integrated evaluation model that is designed to lower the cost, improve the quality, and broaden the impact of evaluative services for mission-oriented organizations.
 
 **ID: `HOME.HERO.buttons`**
-Context: One orange button, to "How the program runs" on Evaluation Process. The outlined
-"Contact us" beside it came off in v9 with the Contact page.
-Fits: 2–4 words.
-> Our program
+Context: Since v110, the app's two buttons: an orange one to the Demo page and a white-outlined
+one beside it to the Download page, the same labels as the buttons under the tool cards
+(`HOME.METHODS.demo`). They wrap onto two lines on a phone. Until v110 this was one orange
+button, "Our program", to "How the program runs" on Evaluation Process; the "Our program"
+button in §B5 still goes there. The outlined "Contact us" came off in v9 with the Contact page.
+Fits: 2–4 words each.
+> Try the demo
+> Download the app
 
 **ID: `HOME.HERO.badge`**
 Context: Card overlapping the bottom of the hero image. Since v81 one sentence, with no full
@@ -1407,9 +1453,11 @@ stop, and an orange accent word; until then a big number ("1.5%") and a phrase a
 It is the hero's one claim about what Ascent gives a program. Since v89 the card is a dark teal,
 halfway between the site's two darkest and a shade lighter than its other cards; the sentence is white and the accent word orange
 (the sentence was teal in v83 only). "MEL" (monitoring, evaluation
-and learning) is not spelled out anywhere on the site.
+and learning) is not spelled out anywhere on the site. Since v110 the sentence leads with the
+software, to go with the hero's app buttons; it was "Unrestricted implementation support and
+intuitive software make…". The swap is mine.
 Fits: ~100 characters, about two lines on desktop; it covers more of the image on a phone.
-> Unrestricted implementation support and intuitive software make MEL accessible to {{every}} program
+> Intuitive software and unrestricted implementation support make MEL accessible to {{every}} program
 
 ## B2. Evaluation that goes further
 
@@ -1570,8 +1618,9 @@ sit mid-page. Plain names first; the full detail is on Evaluation Process.
 > **Monitoring, learning and reporting.** Ensuring the program continues to work while communicating impact to stakeholders and incorporating policy and other contextual factors.
 
 **ID: `HOME.BRIEF.links`**
-Context: A solid button. A text link after it, "How the model works", went to Our Model
-and came off in v79 when that page became unlisted.
+Context: A solid button, to "How the program runs" on Evaluation Process. Since v110 it is the
+home page's only "Our program" button: the hero's went to the app. A text link after it, "How
+the model works", went to Our Model and came off in v79 when that page became unlisted.
 > Our program
 
 ---
@@ -1895,8 +1944,10 @@ gone, and the app below now shows the sequence. The text is centred over the app
 the black box" is over the cards. Since v98 it is only the eyebrow and the heading, which lead
 straight into the app: the two paragraphs under them came off in v97, and the one line that
 replaced them in v98.
-Anchored at `#pilot-sequence` — since v14 both "Our program" buttons on the home page land
-here (they went to `#flagship`, on the removed "Two ways in" section).
+Anchored at `#pilot-sequence` — the "Our program" button in "Ascent Evaluation, in brief"
+on the home page lands here (since v14; it went to `#flagship`, on the removed "Two ways in"
+section). The hero's "Our program" button landed here too until v110, when it gave way to the
+app's buttons.
 
 The app, **new in v73**, is live from `evaluationguide.netlify.app`, the full width of the
 page and as tall as the app itself. The app tells the page its height, so the frame grows and
@@ -2060,7 +2111,7 @@ the app gives them. Keep them roughly this length or the grid goes ragged.
 Context: New in v70. One orange button under the six cards, left-aligned with the heading,
 to the Download page: having seen the views in the browser, this is where a visitor gets the
 app for their own program. Same label as the Download page's heading and the home page's
-second button (`HOME.METHODS.demo`).
+two outlined download buttons (`HOME.HERO.buttons`, `HOME.METHODS.demo`).
 Fits: 2–4 words.
 > Download the app
 
@@ -2080,10 +2131,12 @@ Context: One button since v9; "Tell us what broke" went to Contact.
 > Back to home
 
 **ID: `NOTFOUND.cards`**
-Context: One shortcut card so the page is useful rather than just apologetic. The
-third, to the Fund page, came off in v6; the second, to Our Model ("Why evaluation costs
-what it costs, and what we changed."), came off in v79 when that page became unlisted.
-> Heading: Evaluation Process — The four-phase evaluation pipeline.
+Context: One shortcut card so the page is useful rather than just apologetic. Since v110 it
+goes to the Demo page, the place most visitors are sent; the line under it is mine. Until then
+it went to Evaluation Process ("The four-phase evaluation pipeline."). The third card, to the
+Fund page, came off in v6; the second, to Our Model ("Why evaluation costs what it costs, and
+what we changed."), came off in v79 when that page became unlisted.
+> Heading: Demo — Try the app in your browser.
 
 ---
 
@@ -2110,8 +2163,12 @@ description is the grey summary line beneath it in search results.
 characters.
 
 **ID: `SEO.home`**
+Context: The description is also the summary shown under a link to the home page in a message
+or social post. Since v110 its second sentence describes the app, in the words of `SEO.demo`;
+it was "Ascent helps nonprofits learn what their programs cause, for whom, and why—at a price
+they can meet." That sentence is mine; the first is yours. 156 characters.
 > Title: The Ascent Collaborative—nonprofit program evaluation
-> Description: Program evaluation is more than measurement. Ascent helps nonprofits learn what their programs cause, for whom, and why—at a price they can meet.
+> Description: Program evaluation is more than measurement. Ascent's app helps program teams map every facet of a program, measure outcomes and test the effects of change.
 
 **ID: `SEO.about`**
 Context: Rewritten in v10, when both lines described the quality assurance commitments,
