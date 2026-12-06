@@ -3,7 +3,44 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 113 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+**Version:** 115 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+
+> **What changed in v115.** At your request, the first card under "Evaluation that Goes Further"
+> on Home, **Logic Models & Metric Integration**, shows your new screenshot: the Run workshops
+> activity opened as its process chain (its steps, branches and loops down to Workshop attendances),
+> over the logic model. It is cropped from the right to the card's 16:9 shape, so the app window's
+> left edge, sidebar and title stay whole; the New and ? buttons at the far right are trimmed off.
+> Like the other cards it is 1600 × 900.
+>
+> Only Home changed. That card used to share its picture with **Evaluative Foundation** on
+> Evaluation Process; Home now has its own file, and Evaluation Process still shows the logic
+> model. The swap is in the Images tab's history and can be undone there.
+>
+> The picture's description (`ALT.home_phases`, Thumbnail 1) now says what it shows: "One activity
+> in the logic model opened as its process chain: the steps, branches and loops that lead from the
+> activity to the output it produces" (was "Logic model linking a program's inputs and activities
+> through its outputs to short-, medium- and long-term outcomes"). **No ID changed.**
+>
+> Worth a look: the card's dropdown text (`HOME.METHODS.phases`, Description 1) still describes
+> the whole logic model: "Map how a program's inputs and activities lead to its outputs and its
+> short-, medium- and long-term outcomes, and tie each part of the model to the metrics that will
+> track it." The picture now shows the inside of one activity. And the first phase cards on Home
+> and Evaluation Process no longer show the same thing.
+
+> **What changed in v114.** At your request, the app screenshot in the home hero is larger, as
+> large as it can be without moving any of the text beside it. On screens 1220px wide and up it
+> is 612 × 423px (was 530 × 367), about 15% wider. The text column there is now just as wide as
+> the headline's first line, "Analytics based in", and the gap between text and picture is 40px
+> (was 64px). Below 1220px the text column keeps its old width and the picture gains the 24px
+> from the gap. Phones are unchanged.
+>
+> I measured the hero at thirteen widths, from 901px to 1920px, before and after: every line of
+> the headline and the paragraph breaks where it did, and the hero is the same height. The
+> picture's right edge still lines up with the orange Download button in the nav. Returning
+> visitors' browsers are told to fetch the stylesheet afresh. **No ID changed.**
+>
+> Worth a look: the headline now has only a few pixels to spare on wide screens. If its wording
+> changes, the text column needs re-measuring (see `HOME.HERO.h1`).
 
 > **What changed in v113.** At your request, the picture in the home hero is now a screenshot of
 > the app: the whole screen on the logic model view, with the job-readiness sample program's Whole
@@ -1503,10 +1540,15 @@ Evaluation Process, Our Model and About.
 The dark banner at the top. Text on the left; on the right, since v113, a screenshot of the app
 on its logic model view (until then an illustration of a mountain ridge). The badge that
 overlapped the bottom of the picture (`HOME.HERO.badge`) came off in v113, so nothing covers it.
+Since v114 the picture is as large as it can be without moving the text: 612px wide on screens
+1220px and up (was 530), with the text column only as wide as the headline's first line.
 
 **ID: `HOME.HERO.h1`**
 Context: The biggest text on the site. It does not say what Ascent sells; the lead
-below has to carry all of that.
+below has to carry all of that. Since v114, on screens 1220px and up, the text column is sized
+to this heading's widest line, "Analytics based in" (524px of the column's 528px), so the picture
+beside it can be larger. A longer word or line here would break differently: tell me when the
+wording changes, so the column can be measured again.
 Fits: 3 lines at desktop, 4 on mobile. Currently ~57 characters.
 > Analytics based in {{trust,}} application in {{context.}}
 
@@ -1552,7 +1594,9 @@ and moved here). Three cards between the lead and the tool-view cards: Evaluatio
 phase screenshots with a home-page name underneath (not the phase names on that page). Since
 v49 they no longer link to Evaluation Process: like the tool-view cards, a click opens a short
 description and a second click closes it. Without JavaScript the descriptions are shown. They
-reuse the screenshots of `PROGRAMS.CARDS.*` (alt text in `ALT.home_phases`). The descriptions
+reuse the screenshots of `PROGRAMS.CARDS.*` (alt text in `ALT.home_phases`), except the first:
+since v115 it has its own, a process chain inside one activity, where Evaluation Process shows
+the whole logic model. The descriptions
 are mine, written from the screenshots and the phase sections; correct them freely.
 Fits: Name ≤ ~35 characters; description 1–2 sentences, ~200 characters. Three across on
 desktop, one column on narrow screens.
@@ -2272,9 +2316,13 @@ retaken from the current demo in v111; they show the same views, so the wording 
 > Card 4: Scenario dashboard showing every indicator in the model under a chosen funding scenario
 
 **ID: `ALT.home_phases`**
-Context: New in v27. The three phase-card screenshots on the home page, which are the same
-screenshots as `ALT.programs` cards 1–3, so the wording matches it.
-> Thumbnail 1: Logic model linking a program's inputs and activities through its outputs to short-, medium- and long-term outcomes
+Context: New in v27. The three phase-card screenshots on the home page. Thumbnails 2 and 3 are
+the same screenshots as `ALT.programs` cards 2 and 3, so the wording matches it. Since v115
+Thumbnail 1 is Home's own picture, a process chain, so it no longer matches `ALT.programs` Card 1;
+until then it read "Logic model linking a program's inputs and activities through its outputs to
+short-, medium- and long-term outcomes". The sample data (a job-readiness program) is not
+described.
+> Thumbnail 1: One activity in the logic model opened as its process chain: the steps, branches and loops that lead from the activity to the output it produces
 > Thumbnail 2: Data lineage view tracing each number in the model back to the data series it comes from
 > Thumbnail 3: Analysis of one program activity: its trend over time, what moves it, its sensitivity to inputs and the assumptions it rests on
 
