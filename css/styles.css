@@ -613,8 +613,11 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-7) 0; }
 }
 .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: var(--sp-8);
+  /* The text column is exactly as wide as it was before v114 (it was 1.05fr of what a 4rem
+     gap left), so no line of the text moves. The gap is 2.5rem since v114, and the 1.5rem
+     saved goes to the picture. */
+  grid-template-columns: calc((100% - 4rem) * 0.525) minmax(0, 1fr);
+  gap: 2.5rem;
   align-items: center;
   padding-block: clamp(3.5rem, 8vw, 7rem);
 }
@@ -647,6 +650,14 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-7) 0; }
 }
 .hero__media img { width: 100%; height: 100%; object-fit: cover; }
 
+/* From here the content stops widening (1180px). The text column needs only the width of
+   the headline's first line, "Analytics based in" (524px at its full 72px), and the paragraph
+   under it fits in that too, so the picture takes the rest: 612px wide, up from 530 (v114).
+   If the headline's wording changes, measure its widest line again: any narrower than that
+   line and the headline breaks differently. */
+@media (min-width: 1220px) {
+  .hero__inner { grid-template-columns: 528px minmax(0, 1fr); }
+}
 @media (max-width: 900px) {
   .hero__inner { grid-template-columns: 1fr; gap: var(--sp-6); }
 }
