@@ -641,33 +641,11 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-7) 0; }
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  /* The shape of assets/hero.png, so nothing is cropped: the sun sits close to its right
-     edge. The file has its own transparent rounded corners, so this box has no background
-     to show through them. */
+  /* The shape of assets/hero.png, so nothing is cropped. Since v113 it is a screenshot of the
+     whole app, edge to edge, so none of it may be cut off; overflow rounds its corners. */
   aspect-ratio: 1903 / 1316;
 }
 .hero__media img { width: 100%; height: 100%; object-fit: cover; }
-
-.hero__badge {
-  position: absolute;
-  left: var(--sp-5);
-  bottom: var(--sp-5);
-  right: var(--sp-5);
-  /* Halfway between teal-800 and teal-900. Any darker and the card sinks into the ridge
-     behind it, which is teal-900. */
-  background: color-mix(in srgb, color-mix(in srgb, var(--teal-800) 50%, var(--teal-900)) 92%, transparent);
-  backdrop-filter: blur(8px);
-  color: var(--text);
-  border-radius: var(--radius);
-  padding: var(--sp-4);
-  display: flex;
-  align-items: center;
-  gap: var(--sp-4);
-  box-shadow: var(--shadow);
-}
-.hero__badge p { margin: 0; font-size: var(--step-0); line-height: 1.4; }
-/* {{…}} in HOME.HERO.badge, in orange. */
-.hero__badge em { font-style: normal; font-weight: 700; color: var(--accent-strong); }
 
 @media (max-width: 900px) {
   .hero__inner { grid-template-columns: 1fr; gap: var(--sp-6); }

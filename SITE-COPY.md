@@ -3,7 +3,32 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 112 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+**Version:** 113 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+
+> **What changed in v113.** At your request, the picture in the home hero is now a screenshot of
+> the app: the whole screen on the logic model view, with the job-readiness sample program's Whole
+> program layer centred in the canvas and both side panes collapsed. It is the same size and shape
+> as the picture it replaced (the mountain ridge with its rising line of data points), so nothing
+> else in the hero moved. The ridge picture is in the Images tab's history and can be put back
+> from there.
+>
+> The badge that sat over the bottom of the picture is gone, so the whole screenshot shows. Its
+> sentence, "Intuitive software and unrestricted implementation support make MEL accessible to
+> **every** program", went with it, and `HOME.HERO.badge` is retired. A copy of the site from just
+> before is in `~/Desktop/Ascent Website archive/2026-12-06 before hero badge removed/`, and v112 is
+> in this editor's History.
+>
+> The picture's description (`ALT.home`, Hero) now says what the screenshot shows: "The app open on
+> a logic model linking a program's inputs and activities through its outputs to short-, medium-
+> and long-term outcomes, with a value on every node" (was "Stylised mountain ridge with a rising
+> line of plotted data points"). It is worded like the logic model screenshot on Evaluation Process
+> (`ALT.programs`, Card 1). Returning visitors' browsers are told to fetch the stylesheet afresh.
+> **No other ID changed.**
+>
+> Worth a look: the badge was the hero's one claim about what Ascent gives a program, and with "in
+> brief" gone in v112 it was the last mention of implementation support on Home. Home now says
+> nothing about it; About still does. The screenshot's labels are too small to read at hero size,
+> so it shows what the app looks like rather than what it says.
 
 > **What changed in v112.** At your request, the last section on Home, "Ascent Evaluation, in
 > brief", is off the site: the illustration of a team at one table, the heading "Evaluation and
@@ -1475,7 +1500,9 @@ Evaluation Process, Our Model and About.
 
 ## B1. Hero
 
-The dark banner at the top. Text on the left, illustration on the right.
+The dark banner at the top. Text on the left; on the right, since v113, a screenshot of the app
+on its logic model view (until then an illustration of a mountain ridge). The badge that
+overlapped the bottom of the picture (`HOME.HERO.badge`) came off in v113, so nothing covers it.
 
 **ID: `HOME.HERO.h1`**
 Context: The biggest text on the site. It does not say what Ascent sells; the lead
@@ -1499,18 +1526,6 @@ program" button, in "Ascent, in brief", went there too until v112 removed that s
 Fits: 2–4 words each.
 > Try the demo
 > Download the app
-
-**ID: `HOME.HERO.badge`**
-Context: Card overlapping the bottom of the hero image. Since v81 one sentence, with no full
-stop, and an orange accent word; until then a big number ("1.5%") and a phrase about the fee.
-It is the hero's one claim about what Ascent gives a program. Since v89 the card is a dark teal,
-halfway between the site's two darkest and a shade lighter than its other cards; the sentence is white and the accent word orange
-(the sentence was teal in v83 only). "MEL" (monitoring, evaluation
-and learning) is not spelled out anywhere on the site. Since v110 the sentence leads with the
-software, to go with the hero's app buttons; it was "Unrestricted implementation support and
-intuitive software make…". The swap is mine.
-Fits: ~100 characters, about two lines on desktop; it covers more of the image on a phone.
-> Intuitive software and unrestricted implementation support make MEL accessible to {{every}} program
 
 ## B2. Evaluation that goes further
 
@@ -2233,13 +2248,17 @@ not meant to be shared.
 Read aloud by screen readers in place of each image. Nobody sees these, but they're the
 difference between a usable page and an unusable one for blind visitors. They'll all
 need rewriting once real photographs replace the placeholder illustrations — describe
-what's actually in the photo. The deck's note on the hero stands: a graphic mark, not a
-stock photo of people at a whiteboard.
+what's actually in the photo. The deck's note on the hero (a graphic mark, not a stock photo of
+people at a whiteboard) held until v113, when the hero became a screenshot of the app.
 
 **ID: `ALT.home`**
 Context: Since v112 only the hero. The in-brief block's illustration ("Illustration of an
-evaluation team and program staff working at one table") went with that section.
-> Hero: Stylised mountain ridge with a rising line of plotted data points
+evaluation team and program staff working at one table") went with that section. Since v113 the
+hero is a screenshot of the app, so the description says what it shows, worded like
+`ALT.programs` Card 1. The sample data in it (a job-readiness program) is not described: it is
+example data, not a client result. It was "Stylised mountain ridge with a rising line of plotted
+data points".
+> Hero: The app open on a logic model linking a program's inputs and activities through its outputs to short-, medium- and long-term outcomes, with a value on every node
 
 **ID: `ALT.programs`**
 Context: Cards 1–4 describe real screenshots since v13, so they say what the image shows
