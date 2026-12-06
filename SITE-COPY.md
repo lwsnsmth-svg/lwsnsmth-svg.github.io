@@ -3,7 +3,29 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 111 · **Updated:** 2 December 2026 · **Covers:** 8 pages
+**Version:** 112 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+
+> **What changed in v112.** At your request, the last section on Home, "Ascent Evaluation, in
+> brief", is off the site: the illustration of a team at one table, the heading "Evaluation and
+> capacity building that integrates into program teams", the paragraph about the implementation
+> support professional who embeds in program teams, "The process is the program.", the four
+> one-line phases and the "Our program" button. Home now ends on the statistics strip.
+>
+> It is kept whole for when you want it back, three ways: a full copy of the site in
+> `~/Desktop/Ascent Website archive/2026-12-06 before in-brief removed/`, the git tag
+> `v111-before-in-brief-removed`, and v111 in this editor's History. Its six IDs
+> (`HOME.BRIEF.eyebrow`, `.h2`, `.lead`, `.body`, `.list` and `.links`) and its image description
+> (the "In-brief block" line of `ALT.home`) are retired and will not be reused, so a restore puts
+> them back exactly as they were. Its layout styles stay in the stylesheet for the same reason.
+> It was the page's last section (§B5), so nothing renumbered. **No other ID changed.**
+>
+> Worth a look: Home no longer has an "Our program" button (the hero's gave way to the app in
+> v110), so the evaluation program is now reached from "See the evaluation process" under Why it
+> matters, and from the nav. Nothing on the site links to "How the program runs" on Evaluation
+> Process any more. The hero badge's "unrestricted implementation support" is no longer explained
+> anywhere on Home; this section was where the embedded professional was described. And the page
+> now ends on the problem ("The organizations that need it most can least afford it"), with nothing
+> after it saying what Ascent does about it.
 
 > **What changed in v111.** At your request, the seven screenshots in the cards are new, taken
 > from the demo as it is today (the same job-readiness sample program). Each one matches its card:
@@ -1428,10 +1450,12 @@ evaluation as counting — people served, percentages, averages — that it is m
 that, in plain terms. **Simplified on 1 October (v8):** the six method cards became three
 short paragraphs of plain prose (§B2), which also say how Ascent combines evaluation
 capacity building with implementation science, and the hypothetical job-training example
-that followed them was removed. Ascent itself comes second, in a single "in brief" section
-near the bottom. **Reoriented on 2 December (v110)** around the app, which is what most
+that followed them was removed. Ascent itself came second, in a single "in brief" section
+at the bottom. **Reoriented on 2 December (v110)** around the app, which is what most
 visitors now come to see: the hero's buttons go to Demo and Download, so the evaluation
-program is reached lower down, from "Why it matters" (§B3) and "in brief" (§B5).
+program is reached lower down, from "Why it matters" (§B3). **"Ascent, in brief" came off on
+6 December (v112)** at your request (`HOME.BRIEF.*`, once §B5); it is kept in the archive and in
+git for when you want it back.
 
 The hero is yours; since v110 its buttons are "Try the demo" and "Download the app". The "What evaluation is" section that followed it — the
 "Measurement tells you what happened. Evaluation tells you what your program caused."
@@ -1439,11 +1463,13 @@ heading and its two-column comparison table (`HOME.MORE.*`) — was removed at y
 so the page now goes straight from the hero to "How evaluation goes further". The "What we will not
 do" standards band (`HOME.STANDARDS.*`) was removed the same way. The closing call to action
 (`HOME.CTA.*`, "Tell us what you're trying to understand") came off in v9 with the Contact
-page, so the page now ends on "Ascent, in brief".
+page, so the page ended on "Ascent, in brief" until v112, and now ends on the statistics strip
+(§B4).
 
 Removed in the rebuild to make room: the problem split
-(`HOME.PROBLEM.*`), the four pipeline cards (`HOME.PIPELINE.*` — the pipeline now appears
-as four one-line bullets in `HOME.BRIEF.list`), the four "ways in" cards (`HOME.HELP.*`),
+(`HOME.PROBLEM.*`), the four pipeline cards (`HOME.PIPELINE.*` — the pipeline then appeared
+as four one-line bullets in `HOME.BRIEF.list`, which went with "in brief" in v112), the four
+"ways in" cards (`HOME.HELP.*`),
 and the row of study citations (`HOME.EVIDENCE.*`). All of that content still lives on
 Evaluation Process, Our Model and About.
 
@@ -1468,8 +1494,8 @@ Fits: 3–4 lines, ~180 characters; the v71 wording runs longer.
 Context: Since v110, the app's two buttons: an orange one to the Demo page and a white-outlined
 one beside it to the Download page, the same labels as the buttons under the tool cards
 (`HOME.METHODS.demo`). They wrap onto two lines on a phone. Until v110 this was one orange
-button, "Our program", to "How the program runs" on Evaluation Process; the "Our program"
-button in §B5 still goes there. The outlined "Contact us" came off in v9 with the Contact page.
+button, "Our program", to "How the program runs" on Evaluation Process; the other "Our
+program" button, in "Ascent, in brief", went there too until v112 removed that section. The outlined "Contact us" came off in v9 with the Contact page.
 Fits: 2–4 words each.
 > Try the demo
 > Download the app
@@ -1585,10 +1611,11 @@ Now a bridge rather than an opener: having argued that evaluation is valuable, t
 shows who can't get it. A heading and a one-sentence lead, then three numbers that count up
 as they scroll into view. The fourth stat
 (phases in the pipeline) came out; it was about Ascent, and this strip is about the sector.
+Since v112 it is the page's last section: "Ascent, in brief" followed it until then.
 
 **ID: `HOME.STATS.h2`**
-Context: New heading. It turns three numbers into an argument and hands the reader to the
-next section, where Ascent appears.
+Context: New heading. It turns three numbers into an argument. It handed the reader to
+"Ascent, in brief", where Ascent appeared; since v112 nothing follows it, and the page ends here.
 > The organizations that need it most can least afford it
 
 **ID: `HOME.STATS.lead`**
@@ -1613,42 +1640,6 @@ Fits: 2–3 lines at this width; one sentence.
 **ID: `HOME.STATS.disclaimer`**
 Context: The source citation. Keep it visible — precision is part of the pitch.
 > Source: Innovation Network, State of Evaluation 2016.
-
-## B5. Ascent, in brief
-
-Illustration left, text right, light grey background. The program summary you asked for,
-kept to one section so the page stays about evaluation.
-
-**ID: `HOME.BRIEF.eyebrow`**
-> Ascent Evaluation, in brief
-
-**ID: `HOME.BRIEF.h2`**
-Context: Names the differentiator — the work integrates into the program team — rather than
-the service, because the page above has already explained the service.
-Fits: 2 lines.
-> Evaluation and capacity building that integrates into program teams
-
-**ID: `HOME.BRIEF.lead`**
-> An implementation support professional embeds within programs teams and carries them through **full and recursive** evaluations, turning evaluation findings into holistic changes the organization can actually make.
-
-**ID: `HOME.BRIEF.body`**
-Context: Since v42 a statement of principle rather than the program in facts: the two years,
-the $500,000 ceiling and the 1.5% fee are no longer here (since v81 the fee is nowhere on the site).
-> The process is the program. Participants’ active collaboration in pursuing inquiry, scoping analysis, and employing new methods is central to both the ethics of Ascent’s practice and the achievement of its mission.
-
-**ID: `HOME.BRIEF.list`**
-Context: The four phases, one line each, replacing the four pipeline cards that used to
-sit mid-page. Plain names first; the full detail is on Evaluation Process.
-> **Evaluative foundation.** What is this program trying to do, for whom, and why we believe it will work.
-> **Data architecture.** What data is needed, from whom, through what means, and how to ensure quality.
-> **Analytics and inference.** What the data tell us, and with what degree of confidence, about how the program works and what of its characteristics are effective.
-> **Monitoring, learning and reporting.** Ensuring the program continues to work while communicating impact to stakeholders and incorporating policy and other contextual factors.
-
-**ID: `HOME.BRIEF.links`**
-Context: A solid button, to "How the program runs" on Evaluation Process. Since v110 it is the
-home page's only "Our program" button: the hero's went to the app. A text link after it, "How
-the model works", went to Our Model and came off in v79 when that page became unlisted.
-> Our program
 
 ---
 # C. About
@@ -1972,10 +1963,10 @@ gone, and the app below now shows the sequence. The text is centred over the app
 the black box" is over the cards. Since v98 it is only the eyebrow and the heading, which lead
 straight into the app: the two paragraphs under them came off in v97, and the one line that
 replaced them in v98.
-Anchored at `#pilot-sequence` — the "Our program" button in "Ascent Evaluation, in brief"
-on the home page lands here (since v14; it went to `#flagship`, on the removed "Two ways in"
-section). The hero's "Our program" button landed here too until v110, when it gave way to the
-app's buttons.
+Anchored at `#pilot-sequence`, though since v112 nothing links here. The "Our program" button
+in "Ascent Evaluation, in brief" on the home page landed here from v14 (before that it went to
+`#flagship`, on the removed "Two ways in" section) until that section came off in v112. The
+hero's "Our program" button landed here too until v110, when it gave way to the app's buttons.
 
 The app, **new in v73**, is live from `evaluationguide.netlify.app`, the full width of the
 page and as tall as the app itself. The app tells the page its height, so the frame grows and
@@ -2246,8 +2237,9 @@ what's actually in the photo. The deck's note on the hero stands: a graphic mark
 stock photo of people at a whiteboard.
 
 **ID: `ALT.home`**
+Context: Since v112 only the hero. The in-brief block's illustration ("Illustration of an
+evaluation team and program staff working at one table") went with that section.
 > Hero: Stylised mountain ridge with a rising line of plotted data points
-> In-brief block: Illustration of an evaluation team and program staff working at one table
 
 **ID: `ALT.programs`**
 Context: Cards 1–4 describe real screenshots since v13, so they say what the image shows
