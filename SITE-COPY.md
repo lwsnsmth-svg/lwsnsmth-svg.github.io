@@ -3,7 +3,44 @@
 Every piece of text on the site, in the order a visitor meets it, with the context
 you need to judge whether the wording is right.
 
-**Version:** 115 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+**Version:** 117 · **Updated:** 6 December 2026 · **Covers:** 8 pages
+
+> **What changed in v117.** Your edits to Home are applied, word for word:
+>
+> - **Hero headline** (`HOME.HERO.h1`): "Context-rich analytics that build **trust** and drive
+>   **outcomes.**", with the two words in orange (was "Analytics based in **trust,** application in
+>   **context.**"). It now runs to four lines on desktop, one more than before, so the hero is a few
+>   pixels taller.
+> - **Hero lead** (`HOME.HERO.lead`): "Our mission is to lower the cost and broaden the impact of
+>   monitoring, evaluation and learning for change-making organizations." About 130 characters, back
+>   inside the ~180 it was sized for (the old sentence ran to about 230).
+> - **Phase cards** (`HOME.METHODS.phases`): all three descriptions are shorter.
+> - **Tool cards** (`HOME.METHODS.tools`): Descriptions 1 and 3 are shorter, and 3 now opens "Build
+>   an evidence base". A double space after its first comma is now a single one; a browser shows
+>   one space either way.
+> - **Why it matters** (`HOME.WHY.leaders`): "so resources can go…" (was "so limited resources…")
+>   and "…global fields of research and practice" (was "…of research").
+>
+> The larger hero picture from v114 still fits: I measured the new headline in the narrower text
+> column, and it breaks onto the same four lines as it would in the old, wider one, so the picture
+> stays 612px wide. **No ID changed.**
+>
+> Worth a look: the lead's first line now has only 2px to spare in that column on wide screens. If
+> a browser draws the text a little wider, "the" drops to the second line, which still leaves three
+> lines. And Description 1 still describes the whole logic model, while its card's picture has
+> shown one activity's process chain since v115.
+
+> **What changed in v116.** Your edits to the header of "Evaluation that Goes Further" on Home
+> (`HOME.METHODS.intro`) are applied. The heading now ends "…and a platform to drive it" (was "to
+> monitor it all"). You emptied the lead, so the sentence under the heading is gone: "Ascent's
+> recursive process links program inputs to final outcomes and incorporates practice context to
+> build a dynamic outcomes model." The empty field stays in the doc, as the tagline's did in v81.
+>
+> At your request, the two buttons that closed that section, "Try the demo" and "Download the
+> app", are gone, and `HOME.METHODS.demo` is retired. The section now ends on the six cards. Home
+> still links to both pages from the hero's buttons and the nav. A copy of the site from just
+> before is in `~/Desktop/Ascent Website archive/2026-12-06 before Goes Further buttons removed/`.
+> **No other ID changed.**
 
 > **What changed in v115.** At your request, the first card under "Evaluation that Goes Further"
 > on Home, **Logic Models & Metric Integration**, shows your new screenshot: the Run workshops
@@ -1545,24 +1582,27 @@ Since v114 the picture is as large as it can be without moving the text: 612px w
 
 **ID: `HOME.HERO.h1`**
 Context: The biggest text on the site. It does not say what Ascent sells; the lead
-below has to carry all of that. Since v114, on screens 1220px and up, the text column is sized
-to this heading's widest line, "Analytics based in" (524px of the column's 528px), so the picture
-beside it can be larger. A longer word or line here would break differently: tell me when the
-wording changes, so the column can be measured again.
-Fits: 3 lines at desktop, 4 on mobile. Currently ~57 characters.
-> Analytics based in {{trust,}} application in {{context.}}
+below has to carry all of that. Since v114, on screens 1220px and up, the text column is a fixed
+528px so the picture beside it can be larger; it was sized to the v114 heading's first line,
+"Analytics based in" (524px). Since v117 (your wording) the heading's widest line is about 457px,
+so it has room, and the lead below is the tighter fit. Tell me when the wording changes, so the
+column can be measured again.
+Fits: 4 lines at desktop since v117 (3 before). Currently ~59 characters.
+> Context-rich analytics that build {{trust}} and drive {{outcomes.}}
 
 **ID: `HOME.HERO.lead`**
 Context: The one paragraph that has to explain what you actually do. Sits directly
-under the headline and does the work the headline deliberately doesn't. Since v71 it opens
-with the organization's name and runs to about 230 characters, past the ~180 it was sized for.
-Fits: 3–4 lines, ~180 characters; the v71 wording runs longer.
-> The Ascent Collaborative's mission is to champion and implement an integrated evaluation model that is designed to lower the cost, improve the quality, and broaden the impact of evaluative services for mission-oriented organizations.
+under the headline and does the work the headline deliberately doesn't. Since v117 (your edit)
+it is about 130 characters and opens "Our mission"; from v71 it opened with the organization's
+name and ran to about 230, past the ~180 it was sized for. On screens 1220px and up its first
+line is 526px of the text column's 528px (see `HOME.HERO.h1`).
+Fits: 3–4 lines, ~180 characters. Three lines on desktop since v117.
+> Our mission is to lower the cost and broaden the impact of monitoring, evaluation and learning for change-making organizations.
 
 **ID: `HOME.HERO.buttons`**
 Context: Since v110, the app's two buttons: an orange one to the Demo page and a white-outlined
-one beside it to the Download page, the same labels as the buttons under the tool cards
-(`HOME.METHODS.demo`). They wrap onto two lines on a phone. Until v110 this was one orange
+one beside it to the Download page, the same labels as the buttons that stood under the tool
+cards until v116 (`HOME.METHODS.demo`). They wrap onto two lines on a phone. Until v110 this was one orange
 button, "Our program", to "How the program runs" on Evaluation Process; the other "Our
 program" button, in "Ascent, in brief", went there too until v112 removed that section. The outlined "Contact us" came off in v9 with the Contact page.
 Fits: 2–4 words each.
@@ -1572,21 +1612,23 @@ Fits: 2–4 words each.
 ## B2. Evaluation that goes further
 
 A heading, a lead, a row of three phase cards, since v46 a second row of three tool-view
-cards, and, since v41, a "Try the demo"
-button (and, since v70, a "Download the app" button beside it). The tagline above the
-buttons came off in v81. **Rewritten on 1 October (v8)** to replace six
+cards. From v41 a "Try the demo"
+button closed it (and, from v70, a "Download the app" button beside it); the tagline above the
+buttons came off in v81, and the buttons themselves in v116 (`HOME.METHODS.demo`, retired), so
+the section ends on the cards again. **Rewritten on 1 October (v8)** to replace six
 method cards (`HOME.METHODS.card1`–`card6`); since v40 the two paragraphs that followed the
 cards (`HOME.METHODS.body`) and the "The research behind it" link (`HOME.METHODS.link`) are
 gone too, so the section ended on the cards until v41.
 
 **ID: `HOME.METHODS.intro`**
-Context: The lead is the whole old six-card argument in one sentence: whether it made the
-difference (causal inference, attribution), for whom (impact), why (qualitative analysis),
-and how much to trust it (evidence strength). Keep it one sentence.
+Context: Since v116 the lead is empty, your edit, and the site shows no line under the heading.
+It was "Ascent's recursive process links program inputs to final outcomes and incorporates
+practice context to build a dynamic outcomes model.", the whole old six-card argument in one
+sentence. The heading ended "…a platform to monitor it all" until v116.
 Fits: Heading 1–2 lines; lead ~200 characters. The v81 heading runs to three lines on desktop.
 > Eyebrow: Evaluation that Goes Further
-> Heading: An evaluation process accountable to outcomes and a platform to monitor it all
-> Lead: Ascent's recursive process links program inputs to final outcomes and incorporates practice context to build a dynamic outcomes model.
+> Heading: An evaluation process accountable to outcomes and a platform to drive it
+> Lead: 
 
 **ID: `HOME.METHODS.phases`**
 Context: New in v29 (it began in v27 as `HOME.HERO.phases`, a thumbnail row inside the hero,
@@ -1597,15 +1639,16 @@ description and a second click closes it. Without JavaScript the descriptions ar
 reuse the screenshots of `PROGRAMS.CARDS.*` (alt text in `ALT.home_phases`), except the first:
 since v115 it has its own, a process chain inside one activity, where Evaluation Process shows
 the whole logic model. The descriptions
-are mine, written from the screenshots and the phase sections; correct them freely.
+began as mine, written from the screenshots and the phase sections; you shortened all three in
+v117. Correct them freely.
 Fits: Name ≤ ~35 characters; description 1–2 sentences, ~200 characters. Three across on
 desktop, one column on narrow screens.
 > Name 1: Logic Models & Metric Integration
-> Description 1: Map how a program's inputs and activities lead to its outputs and its short-, medium- and long-term outcomes, and tie each part of the model to the metrics that will track it.
+> Description 1: Map how a program's inputs and activities lead to its outputs and outcomes, and tie each part of the model to the metrics that track it.
 > Name 2: Data Architecture
-> Description 2: Trace every number in the model back to the data series it comes from so its sources are clear and the quality of the evidence can be checked.
+> Description 2: Trace every number in the model back to the data series it comes from.
 > Name 3: Analytics & Forward Planning
-> Description 3: Analyze how a program's results move over time and what drives them, test how sensitive they are to changes in inputs and assumptions, and use that to plan ahead.
+> Description 3: Analyze how results move over time, test how sensitive they are to changes, and use that to plan ahead.
 
 **ID: `HOME.METHODS.tools`**
 Context: New in v46; expanding since v48. A second row of three cards under the phase cards,
@@ -1615,27 +1658,17 @@ description of that view, and clicking again closes it. Without JavaScript the d
 are simply shown. The screenshots are `assets/tool-*.png`; their alt text is in
 `ALT.home_tools`. The sample data in them (a job-readiness program) is example data, not a
 client result. The descriptions began as mine, written from what the screenshots show; you
-rewrote the first two in v55 and the third in v109. Correct them freely. Since v109 the names
+rewrote the first two in v55 and the third in v109, and shortened the first and third in v117.
+Correct them freely. Since v109 the names
 and descriptions on all six cards (these and `HOME.METHODS.phases`) are an eighth larger.
 Fits: Name ≤ ~35 characters; description 1–2 sentences, ~200 characters. Three across, one
 column on narrow screens.
 > Name 1: Stakeholder Mapping
-> Description 1: Lay out everyone with a stake in the program, from funders and governance to the delivery team, partners and the people served, and see how their connections affect your practice.
+> Description 1: Lay out everyone with a stake in the program and see how their connections affect your practice.
 > Name 2: Policy and Practice Context
 > Description 2: Keep track of the rules, regulations, funding formulas and incentives that shape the program: what is in force today, what is proposed, and how changes can affect the program's projections.
 > Name 3: Evidence & Theories of Change
-> Description 3: Trace program inputs to long-term outcomes, attach the evidence and assumptions behind each link, and see at a glance which links are evidenced, mixed, untested or refuted. Expedite your research progress by using your model structure to automatically search research databases for relevant studies.
-
-**ID: `HOME.METHODS.demo`**
-Context: New in v41. Closes the section: a button to the Demo page. The phase cards above
-show screenshots of the tool; this is where a visitor gets to use it. Since v70 a second,
-outlined button beside the orange one goes to the Download page; the two wrap onto two lines
-on a phone. The tagline above them (last "A single app shows the power of our evaluation
-model.") came off in v81: the field is empty, and the site shows no line.
-Fits: Tagline ≤ ~70 characters; each button 2–4 words.
-> Tagline: 
-> Button: Try the demo
-> Button 2: Download the app
+> Description 3: Build an evidence base, attach it to the assumptions behind each link, and see at a glance which are evidenced, mixed, untested or refuted. Expedite your research progress by using your model structure to automatically search research databases for relevant studies.
 
 ## B3. Why it matters
 
@@ -1652,8 +1685,8 @@ Context: Four benefits with bold lead-ins, rewritten in v55 around what the proc
 tool do: track what works, build an evidence base, watch the policy context, and hear from
 participants.
 > Heading: For nonprofit leaders, programs teams, organizers and advocates
-> **Map and monitor efficacy.** Evaluation shows which parts of a program are most effective, so limited resources can go where they count the most.
-> **Build and document a knowledge-base.** Map evidence to internal assumptions about a program's theory of change. Approach programs with clarity and integrate them into global fields of research.
+> **Map and monitor efficacy.** Evaluation shows which parts of a program are most effective, so resources can go where they count the most.
+> **Build and document a knowledge-base.** Map evidence to internal assumptions about a program's theory of change. Approach programs with clarity and integrate them into global fields of research and practice.
 > **Track exogenous effects.** Monitor policy and other contextual developments and project their impacts on program functions.
 > **Hear from the people served.** Qualitative methods put participants' own accounts of what helped into the evidence, tracing the path from program inputs to the effects reported by participants.
 
@@ -2189,7 +2222,7 @@ the app gives them. Keep them roughly this length or the grid goes ragged.
 Context: New in v70. One orange button under the six cards, left-aligned with the heading,
 to the Download page: having seen the views in the browser, this is where a visitor gets the
 app for their own program. Same label as the Download page's heading and the home page's
-two outlined download buttons (`HOME.HERO.buttons`, `HOME.METHODS.demo`).
+outlined download button (`HOME.HERO.buttons`); a second, under the tool cards, came off in v116.
 Fits: 2–4 words.
 > Download the app
 
