@@ -651,10 +651,10 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-7) 0; }
 .hero__media img { width: 100%; height: 100%; object-fit: cover; }
 
 /* From here the content stops widening (1180px). The text column needs only the width of
-   the headline's first line, "Analytics based in" (524px at its full 72px), and the paragraph
-   under it fits in that too, so the picture takes the rest: 612px wide, up from 530 (v114).
-   If the headline's wording changes, measure its widest line again: any narrower than that
-   line and the headline breaks differently. */
+   the widest line of the headline and the paragraph under it, so the picture takes the rest:
+   612px wide, up from 530 (v114). Sized in v114 to the headline's first line then, "Analytics
+   based in" (524px at 72px). Since v117 the paragraph's first line is the widest (526px). If
+   the hero's wording changes, measure its widest line again. */
 @media (min-width: 1220px) {
   .hero__inner { grid-template-columns: 528px minmax(0, 1fr); }
 }
